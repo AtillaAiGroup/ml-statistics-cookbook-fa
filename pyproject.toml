@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ml-statistics-cookbook-fa"
+version = "0.1.0"
+description = "ML & Statistics Cookbook: 28 tested, Persian-first statistics/ML recipes in pure stdlib Python (bootstrap, conformal, calibration, bandits, drift, survival...). AtillAI sample code."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AtillAI", email = "info@atillai.ir" }]
+keywords = ["statistics", "machine-learning", "cookbook", "bootstrap",
+            "conformal-prediction", "calibration", "ab-testing",
+            "bandits", "persian", "data-science"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Natural Language :: Persian",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://atillai.ir"
+
+[project.scripts]
+atillai-cookbook = "ml_statistics_cookbook_fa.cli:main"
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
