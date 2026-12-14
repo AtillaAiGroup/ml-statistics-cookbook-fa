@@ -8,6 +8,12 @@
 >
 > این پروژه یک **کتاب آشپزی آموزشی** از آتیلاست، نه چارچوب تولیدی. پیاده‌سازی‌ها شفافیت و قابلیت ممیزی را به سرعت ترجیح می‌دهند و همهٔ داده‌های دمو **مصنوعی** و برچسب‌خورده‌اند.
 
+![28 recipes by topic, with three measured demo traps](docs/assets/results.svg)
+
+![Anatomy of one recipe: trap, formula, from-scratch code, seeded demo, known-value test, bilingual page](docs/assets/architecture.svg)
+
+*Visuals are generated from the live registry and by running the seeded demos (synthetic data, seed 42): `PYTHONPATH=src python -m ml_statistics_cookbook_fa.plotting`.*
+
 ---
 
 ## چرا این کتاب آشپزی؟ / Why this cookbook?
