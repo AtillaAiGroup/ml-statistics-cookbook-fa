@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="720" viewBox="0 0 1240 720" role="img">
+<title>28 recipes by topic, with measured demo traps</title>
+<rect width="1240" height="720" fill="#F7F0E1"/>
+<rect x="40" y="36" width="1160" height="648" rx="14" fill="#FFFDF6" stroke="#E3D7BE" stroke-width="2"/>
+<line x1="40" y1="82" x2="1200" y2="82" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="128" x2="1200" y2="128" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="174" x2="1200" y2="174" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="220" x2="1200" y2="220" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="266" x2="1200" y2="266" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="312" x2="1200" y2="312" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="358" x2="1200" y2="358" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="404" x2="1200" y2="404" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="450" x2="1200" y2="450" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="496" x2="1200" y2="496" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="542" x2="1200" y2="542" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="588" x2="1200" y2="588" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="634" x2="1200" y2="634" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="40" y1="680" x2="1200" y2="680" stroke="#E3D7BE" stroke-width="1" opacity="0.55"/>
+<line x1="104" y1="36" x2="104" y2="684" stroke="#C4502B" stroke-width="2" opacity="0.5"/>
+<text x="140" y="96" font-family="Georgia,'Times New Roman',serif" font-size="40" font-weight="700" fill="#26324B" text-anchor="start">ML &amp; Statistics Cookbook</text>
+<text x="140" y="132" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="400" fill="#7A7263" text-anchor="start">28 tested recipes · 14 topics · pure stdlib Python · Persian-first</text>
+<text x="140" y="178" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#C4502B" text-anchor="start">Recipes per topic  (one dot = one recipe, counted from the registry)</text>
+<text x="140" y="208" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Hypothesis testing</text>
+<circle cx="452" cy="202" r="11" fill="#C4502B" opacity="0.92"/>
+<circle cx="486" cy="202" r="11" fill="#5F7A5A" opacity="0.92"/>
+<circle cx="520" cy="202" r="11" fill="#5F7A5A" opacity="0.92"/>
+<circle cx="554" cy="202" r="11" fill="#5F7A5A" opacity="0.92"/>
+<circle cx="588" cy="202" r="11" fill="#5F7A5A" opacity="0.92"/>
+<text x="628" y="208" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">5</text>
+<text x="140" y="240" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Calibration</text>
+<circle cx="452" cy="234" r="11" fill="#C4502B" opacity="0.92"/>
+<circle cx="486" cy="234" r="11" fill="#5F7A5A" opacity="0.92"/>
+<circle cx="520" cy="234" r="11" fill="#5F7A5A" opacity="0.92"/>
+<text x="560" y="240" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">3</text>
+<text x="140" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Experimentation</text>
+<circle cx="452" cy="266" r="11" fill="#C4502B" opacity="0.92"/>
+<circle cx="486" cy="266" r="11" fill="#5F7A5A" opacity="0.92"/>
+<circle cx="520" cy="266" r="11" fill="#5F7A5A" opacity="0.92"/>
+<text x="560" y="272" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">3</text>
+<text x="140" y="304" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Metrics</text>
+<circle cx="452" cy="298" r="11" fill="#C4502B" opacity="0.92"/>
+<circle cx="486" cy="298" r="11" fill="#5F7A5A" opacity="0.92"/>
+<circle cx="520" cy="298" r="11" fill="#5F7A5A" opacity="0.92"/>
+<text x="560" y="304" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">3</text>
+<text x="140" y="336" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Drift &amp; monitoring</text>
+<circle cx="452" cy="330" r="11" fill="#C4502B" opacity="0.92"/>
+<circle cx="486" cy="330" r="11" fill="#5F7A5A" opacity="0.92"/>
+<text x="526" y="336" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">2</text>
+<text x="140" y="368" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Models from scratch</text>
+<circle cx="452" cy="362" r="11" fill="#C4502B" opacity="0.92"/>
+<circle cx="486" cy="362" r="11" fill="#5F7A5A" opacity="0.92"/>
+<text x="526" y="368" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">2</text>
+<text x="140" y="400" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Uncertainty</text>
+<circle cx="452" cy="394" r="11" fill="#C4502B" opacity="0.92"/>
+<circle cx="486" cy="394" r="11" fill="#5F7A5A" opacity="0.92"/>
+<text x="526" y="400" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">2</text>
+<text x="140" y="432" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Validation</text>
+<circle cx="452" cy="426" r="11" fill="#C4502B" opacity="0.92"/>
+<circle cx="486" cy="426" r="11" fill="#5F7A5A" opacity="0.92"/>
+<text x="526" y="432" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">2</text>
+<text x="140" y="464" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Bandits &amp; RL</text>
+<circle cx="452" cy="458" r="11" fill="#C4502B" opacity="0.92"/>
+<text x="492" y="464" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">1</text>
+<text x="140" y="496" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Causality</text>
+<circle cx="452" cy="490" r="11" fill="#C4502B" opacity="0.92"/>
+<text x="492" y="496" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">1</text>
+<text x="140" y="528" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Decision-making</text>
+<circle cx="452" cy="522" r="11" fill="#C4502B" opacity="0.92"/>
+<text x="492" y="528" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">1</text>
+<text x="140" y="560" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Interpretability</text>
+<circle cx="452" cy="554" r="11" fill="#C4502B" opacity="0.92"/>
+<text x="492" y="560" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">1</text>
+<text x="140" y="592" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Preprocessing</text>
+<circle cx="452" cy="586" r="11" fill="#C4502B" opacity="0.92"/>
+<text x="492" y="592" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">1</text>
+<text x="140" y="624" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="600" fill="#26324B" text-anchor="start">Survival</text>
+<circle cx="452" cy="618" r="11" fill="#C4502B" opacity="0.92"/>
+<text x="492" y="624" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#7A7263" text-anchor="start">1</text>
+<rect x="800" y="160" width="360" height="470" rx="14" fill="#F7F0E1" stroke="#D9A441" stroke-width="2"/>
+<text x="828" y="204" font-family="Georgia,'Times New Roman',serif" font-size="21" font-weight="700" fill="#26324B" text-anchor="start">Three traps, measured</text>
+<text x="828" y="232" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="start" font-style="italic">seeded synthetic demos (seed 42)</text>
+<text x="828" y="286" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#C4502B" text-anchor="start">Peeking at p, 10 looks</text>
+<text x="828" y="324" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#26324B" text-anchor="start">20.0% false positives</text>
+<text x="828" y="352" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#7A7263" text-anchor="start">vs 5% nominal alpha</text>
+<line x1="828" y1="374" x2="1132" y2="374" stroke="#E3D7BE" stroke-width="1.5"/>
+<text x="828" y="414" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#C4502B" text-anchor="start">Feature selection on all data</text>
+<text x="828" y="452" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#26324B" text-anchor="start">63.3% fake CV accuracy</text>
+<text x="828" y="480" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#7A7263" text-anchor="start">on pure noise vs 40.0% honest</text>
+<line x1="828" y1="502" x2="1132" y2="502" stroke="#E3D7BE" stroke-width="1.5"/>
+<text x="828" y="542" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.5" font-weight="700" fill="#C4502B" text-anchor="start">90% split-conformal interval</text>
+<text x="828" y="580" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="800" fill="#26324B" text-anchor="start">91.2% empirical coverage</text>
+<text x="828" y="608" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="400" fill="#7A7263" text-anchor="start">on 2,000 synthetic test points</text>
+<line x1="828" y1="630" x2="1132" y2="630" stroke="#E3D7BE" stroke-width="1.5"/>
+<text x="140" y="668" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="start" font-style="italic">Educational cookbook, not a production framework — every demo number is reproduced by running the code.</text>
+</svg>

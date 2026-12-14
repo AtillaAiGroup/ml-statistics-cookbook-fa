@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="560" viewBox="0 0 1240 560" role="img">
+<title>Anatomy of one cookbook recipe</title>
+<rect width="1240" height="560" fill="#F7F0E1"/>
+<rect x="40" y="36" width="1160" height="488" rx="14" fill="#FFFDF6" stroke="#E3D7BE" stroke-width="2"/>
+<text x="84" y="102" font-family="Georgia,'Times New Roman',serif" font-size="36" font-weight="700" fill="#26324B" text-anchor="start">Anatomy of one recipe</text>
+<text x="84" y="138" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#7A7263" text-anchor="start">the same six ingredients, 28 times — atillai-cookbook run &lt;slug&gt;</text>
+<rect x="84" y="190" width="160" height="210" rx="12" fill="#F7F0E1" stroke="#C4502B" stroke-width="2"/>
+<circle cx="164.0" cy="238" r="24" fill="#C4502B"/>
+<text x="164.0" y="248" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="800" fill="#FFFDF6" text-anchor="middle">1</text>
+<text x="164.0" y="302" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17.5" font-weight="700" fill="#26324B" text-anchor="middle">The trap</text>
+<text x="164.0" y="332" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">where real projects</text>
+<text x="164.0" y="356" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">actually break</text>
+<text x="257" y="303.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#C4502B" text-anchor="middle">›</text>
+<rect x="270" y="190" width="160" height="210" rx="12" fill="#F7F0E1" stroke="#5F7A5A" stroke-width="2"/>
+<circle cx="350.0" cy="238" r="24" fill="#5F7A5A"/>
+<text x="350.0" y="248" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="800" fill="#FFFDF6" text-anchor="middle">2</text>
+<text x="350.0" y="302" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17.5" font-weight="700" fill="#26324B" text-anchor="middle">The formula</text>
+<text x="350.0" y="332" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">stated plainly,</text>
+<text x="350.0" y="356" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">FA + EN</text>
+<text x="443" y="303.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#C4502B" text-anchor="middle">›</text>
+<rect x="456" y="190" width="160" height="210" rx="12" fill="#F7F0E1" stroke="#D9A441" stroke-width="2"/>
+<circle cx="536.0" cy="238" r="24" fill="#D9A441"/>
+<text x="536.0" y="248" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="800" fill="#FFFDF6" text-anchor="middle">3</text>
+<text x="536.0" y="302" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17.5" font-weight="700" fill="#26324B" text-anchor="middle">From scratch</text>
+<text x="536.0" y="332" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">stdlib only,</text>
+<text x="536.0" y="356" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">auditable code</text>
+<text x="629" y="303.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#C4502B" text-anchor="middle">›</text>
+<rect x="642" y="190" width="160" height="210" rx="12" fill="#F7F0E1" stroke="#C4502B" stroke-width="2"/>
+<circle cx="722.0" cy="238" r="24" fill="#C4502B"/>
+<text x="722.0" y="248" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="800" fill="#FFFDF6" text-anchor="middle">4</text>
+<text x="722.0" y="302" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17.5" font-weight="700" fill="#26324B" text-anchor="middle">Seeded demo</text>
+<text x="722.0" y="332" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">synthetic data,</text>
+<text x="722.0" y="356" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">labelled as such</text>
+<text x="815" y="303.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#C4502B" text-anchor="middle">›</text>
+<rect x="828" y="190" width="160" height="210" rx="12" fill="#F7F0E1" stroke="#5F7A5A" stroke-width="2"/>
+<circle cx="908.0" cy="238" r="24" fill="#5F7A5A"/>
+<text x="908.0" y="248" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="800" fill="#FFFDF6" text-anchor="middle">5</text>
+<text x="908.0" y="302" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17.5" font-weight="700" fill="#26324B" text-anchor="middle">Known-value test</text>
+<text x="908.0" y="332" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">checked against a</text>
+<text x="908.0" y="356" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">reference answer</text>
+<text x="1001" y="303.0" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#C4502B" text-anchor="middle">›</text>
+<rect x="1014" y="190" width="160" height="210" rx="12" fill="#F7F0E1" stroke="#D9A441" stroke-width="2"/>
+<circle cx="1094.0" cy="238" r="24" fill="#D9A441"/>
+<text x="1094.0" y="248" font-family="Georgia,'Times New Roman',serif" font-size="26" font-weight="800" fill="#FFFDF6" text-anchor="middle">6</text>
+<text x="1094.0" y="302" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17.5" font-weight="700" fill="#26324B" text-anchor="middle">Bilingual page</text>
+<text x="1094.0" y="332" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">docs/recipes/*.md</text>
+<text x="1094.0" y="356" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#7A7263" text-anchor="middle">+ CLI to run it</text>
+<rect x="84" y="440" width="1072" height="52" rx="26" fill="#26324B"/>
+<text x="620.0" y="473" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#F7F0E1" text-anchor="middle">zero dependencies  ·  seed 42  ·  no number in the docs that the code did not produce</text>
+</svg>
